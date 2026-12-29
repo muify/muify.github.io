@@ -97,7 +97,8 @@
     });
   }
 
-  /* ---------- language preference ---------- */
+  /* ---------- language preference (survives updates in localStorage) ---------- */
+  try { window.localStorage.setItem("muify-lang", document.documentElement.lang); } catch (err) { /* storage may be unavailable */ }
   Array.prototype.forEach.call(document.querySelectorAll("a.lang[hreflang]"), function (a) {
     a.addEventListener("click", function () {
       try { window.localStorage.setItem("muify-lang", a.getAttribute("hreflang")); } catch (err) { /* storage may be unavailable */ }
