@@ -1,0 +1,14 @@
+{
+  "name": "muify-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Muify website and browser player: English on GitHub Pages, Persian on the Muify server.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test tests/site.test.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}

@@ -1,0 +1,29 @@
+[
+ {
+  "shape": "Field to Player",
+  "theme": "custom · Paper",
+  "axes": "dark/geometric-sans/chromatic-green",
+  "hero": "product-dominant green field, Linux home capture behind an Android Now Playing capture",
+  "nav": "edge-aligned wordmark + flat links + language pill, no hairline",
+  "footer": "mast wordmark over links, license and music credits",
+  "imagery": "product captures 6 + live four-zone web player + cursive μ mark",
+  "photos": 0,
+  "entry": "build",
+  "sections": [
+   "hero",
+   "why",
+   "files",
+   "organize",
+   "player",
+   "linux",
+   "download",
+   "support",
+   "footer"
+  ],
+  "signature": "four-zone Muify web player playing only the seven bundled starter tracks",
+  "waived": [],
+  "prompt": "Muify website and landing page; Spotify-like web player with the app default songs; Persian میو server site with Cloud Archive account; open-source-only English GitHub Pages",
+  "date": "2026-12-29",
+  "mode": "build"
+ }
+]
