@@ -1,10 +1,9 @@
-/* Hallmark · shape: Field to Player · genre: editorial · theme: custom · job: listen · idea: "The page plays like the app: Muify's own green field and note-black, with a working four-zone web player loaded only with the app's seven bundled starter tracks." · vibe: "green-lit, note-black, plain-spoken, tactile"
- * paper: oklch(12.8% 0.014 152) · accent: oklch(77% 0.212 149) · display: Figtree / Vazirmatn · body: Figtree / Vazirmatn · hero: product-dominant green field, Linux home capture behind Android Now Playing capture · nav: edge-aligned wordmark, flat links, language pill, no hairline · footer: mast wordmark, links, legal and music credits · imagery: product captures, 6 (linux home, linux library, android now-playing, sources, library crop, home crop) plus a live built player · signature: the four-zone Spotify-style Muify web player, playable with the seven starter tracks and nothing else
+/* Hallmark · shape: Field to Player · genre: editorial · theme: custom · job: listen · idea: "The page plays like the app: Muify's own green field and note-black, with the open-source Linux and Android captures leading and the standalone web player one tap away." · vibe: "green-lit, note-black, plain-spoken, tactile"
+ * paper: oklch(12.8% 0.014 152) · accent: oklch(77% 0.212 149) · display: Figtree · body: Figtree · hero: product-dominant green field, Linux home capture behind Android Now Playing capture · nav: edge-aligned wordmark, flat links, language pill, no hairline · footer: mast wordmark, links, legal and music credits · imagery: product captures, 6 (linux home, linux library, android now-playing, sources, library crop, home crop) · signature: the green field with tilted desktop and phone captures
  * axes: dark/geometric-sans/chromatic-green · posture: committed · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 · weakest: E, the new web player and tilted hero captures were sized by hand; the render sweep settles spacing, type scale and word density before ship */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 · weakest: E, the tilted hero captures were sized by hand; the render sweep settles spacing, type scale and word density before ship */
 @import url("./tokens.css");
 @import url("./base.css");
-@import url("./webplayer.css");
 
 /* ---------- reveal (one pattern, visible without JS and under reduced motion) ---------- */
 .js .reveal { opacity: 0; transform: translateY(14px); }
@@ -233,11 +232,6 @@ html[lang="fa"] .facts__desc { line-height: 1.8; }
 html[lang="fa"] .bento__title { line-height: 1.45; }
 .bento__body { color: var(--color-muted); max-width: 46ch; }
 
-/* ---------- web player section ---------- */
-.webplayer-section .section-head { margin-block-end: var(--space-xl); }
-.wp-note { margin-block-start: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); max-width: 65ch; }
-html[lang="fa"] .wp-note { line-height: 1.8; }
-
 /* ---------- linux showcase ---------- */
 .linux__shot { margin: 0 0 var(--space-xl); }
 .linux__shot img { width: 100%; height: auto; border-radius: var(--radius-card); outline: 1px solid color-mix(in oklab, var(--color-ink) 16%, transparent); outline-offset: -1px; }
@@ -283,6 +277,7 @@ html[dir="rtl"] .code { direction: ltr; }
   transition: background-color var(--dur-micro) var(--ease-out);
 }
 .copy:hover, .copy:focus-visible { background: color-mix(in oklab, var(--color-action-ink) 26%, transparent); }
+.copy:focus-visible { outline-color: var(--color-action-ink); }
 .copy:active { transform: translateY(1px); }
 .copy__check { display: none; }
 .copy.is-copied .copy__copy { display: none; }

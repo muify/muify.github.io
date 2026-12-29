@@ -12,7 +12,7 @@ run("node", ["--test", "tests/site.test.mjs"]);
 
 const sloplint = process.env.SLOPLINT;
 if (sloplint) {
-  run("node", [sloplint, "out/local/en/index.html", "out/local/fa/index.html", "out/local/styles", "--genre", "editorial"]);
+  run("node", [sloplint, "out/local/index.html", "out/local/styles", "--genre", "editorial"]);
 } else {
   console.log("SLOPLINT not set; skipping Hallmark static sweep.");
 }

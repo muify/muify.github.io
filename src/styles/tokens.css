@@ -20,23 +20,7 @@
   unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
-@font-face {
-  font-family: "Vazirmatn";
-  src: url("../assets/fonts/vazirmatn-arabic-wght-normal.woff2") format("woff2-variations");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0, U+D, U+20, U+A0, U+60C-60D, U+610-612, U+615, U+61B, U+61F, U+621-63A, U+63D, U+640-658, U+65A-65B, U+660-671, U+674, U+679, U+67C, U+67E, U+681, U+685-686, U+688-689, U+691, U+693, U+695-696, U+698, U+69A, U+6A0-6A1, U+6A4, U+6A9-6AD, U+6AF, U+6B5, U+6BA, U+6BC-6BE, U+6C0-6C3, U+6C6-6D0, U+6D2-6D5, U+6DC-6DE, U+6E9, U+6F0-6F9, U+762-763, U+200C-200E, U+2010-2011, U+FB50-FB51, U+FB56-FB59, U+66-FB6D, U+FB7A-FB7D, U+FB88-FB95, U+FB9E-FB9F, U+FBA5, U+FBA7-FBB1, U+FBBF-FBC0, U+FBD3-FBDC, U+FBDE-FBDF, U+FBE2-FBE3, U+FBE8-FBE9, U+FBFC-FBFF, U+FD3E-FD3F, U+FDF2, U+FDFC, U+FE70-FE74, U+FE76-FEFC;
-}
 
-@font-face {
-  font-family: "Vazirmatn";
-  src: url("../assets/fonts/vazirmatn-latin-wght-normal.woff2") format("woff2-variations");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+1FA-1FB, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303, U+309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215, U+FEFF, U+FFFD;
-}
 
 /* ui-craft-detect-ignore-rule: unit-mixing — a token scale intentionally mixes rem type with px borders/spacing */
 :root {
@@ -121,6 +105,10 @@
   --c-field-ink: oklch(14% 0.02 150);
   --c-field-muted: oklch(27% 0.055 150);
   --c-field-rule: oklch(58% 0.15 149);
+  --c-ok-bg: oklch(23% 0.05 149);
+  --c-err-bg: oklch(22% 0.045 25);
+  --c-err-text: oklch(80% 0.12 25);
+  --c-err-border: oklch(55% 0.18 25);
 
   /* semantic theme: night ground (default) */
   --color-paper: var(--c-night-0);
@@ -143,15 +131,6 @@
   --font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
 }
 
-html[lang="fa"] {
-  --font-display: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
-  --font-body: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
-  --tracking-display: 0em;
-  --lead-height: 1.85;
-  --head-height: 1.3;
-  --weight-medium: 700;
-  --weight-display: 900;
-}
 
 .theme-dark {
   --color-paper: var(--c-night-0);
@@ -221,29 +200,4 @@ html[lang="fa"] {
     --section-gap-l: 96px;
     --gap-columns: 16px;
   }
-}
-
-/* Web player: the Muify Linux/Android app surface, replicating app/src/renderer/src/styles/index.css */
-:root {
-  --c-liked: oklch(52% 0.2 285);
-  --wp-hero-top: oklch(35% 0.062 156);
-  --wp-hover: oklch(27.5% 0.008 150);
-}
-
-.theme-app {
-  --color-paper: oklch(11.2% 0.004 150);
-  --color-paper-2: oklch(18.2% 0.006 150);
-  --color-paper-3: oklch(24.5% 0.008 150);
-  --color-ink: oklch(98.5% 0.003 150);
-  --color-ink-2: oklch(79% 0.006 150);
-  --color-muted: oklch(67% 0.008 150);
-  --color-rule: oklch(29% 0.008 150);
-  --color-rule-2: oklch(42% 0.01 150);
-  --color-hover: var(--wp-hover);
-  --color-accent: var(--c-green);
-  --color-accent-ink: oklch(12% 0.01 150);
-  --color-accent-deep: var(--c-green-hi);
-  --color-focus: var(--c-green);
-  --wp-hero-top: oklch(35% 0.062 156);
-  --c-liked: oklch(52% 0.2 285);
 }
