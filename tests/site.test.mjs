@@ -30,18 +30,21 @@ test("english build is open-source only (no Cloud Archive, no account page)", ()
   assert.doesNotMatch(read("pages/404.html"), /\/account\//);
 });
 
-test("persian build uses میو, the cloud section, login link and μ mark", () => {
+test("persian build uses μ, the cloud section, login link and pricing panel", () => {
   const fa = read("server/index.html");
   assert.match(fa, /<html lang="fa" dir="rtl">/);
-  assert.match(fa, /<title>میو:/);
+  assert.match(fa, /<title>μ:/);
   assert.match(fa, /موسیقی‌ات، مال خودت\./);
-  assert.match(fa, /آرشیو ابری میو/);
+  assert.match(fa, /آرشیو ابری μ/);
   assert.match(fa, /id="cloud"/);
   assert.match(fa, /href="\/account\/"/);
   assert.match(fa, /@muifysupport/);
   assert.match(fa, /muify\.45-135-242-168\.nip\.io\/downloads\/install\.sh/);
   assert.match(fa, /id="i-mu"/);
-  assert.doesNotMatch(fa, /مویفای/);
+  assert.doesNotMatch(fa, /مویفای|میو/);
+  assert.match(fa, /۳۰۰٬۰۰۰/);
+  assert.match(fa, /۸۱۰٬۰۰۰/);
+  assert.match(fa, /class="cloud-pricing/);
 });
 
 test("web player embeds exactly the seven bundled starter tracks", () => {

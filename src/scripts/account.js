@@ -5,11 +5,11 @@
 
   var I18N = {
     fa: {
-      brand: "میو",
+      brand: "μ",
       back: "بازگشت به سایت",
       langToggle: "English",
-      title: "حساب میو",
-      subtitle: "ورود به آرشیو ابری میو",
+      title: "حساب μ",
+      subtitle: "ورود به آرشیو ابری μ",
       signIn: "ورود",
       signUp: "ساخت حساب",
       continueGoogle: "ادامه با گوگل",
@@ -66,8 +66,8 @@
       authSuspended: "این حساب معلق شده است.",
       authGoogleConflict: "این حساب از قبل به گوگل دیگری وصل است.",
       authInvalidState: "نشست ورود منقضی شد؛ دوباره امتحان کن.",
-      docTitle: "حساب میو | آرشیو ابری",
-      docTitleSignup: "ساخت حساب میو | آرشیو ابری",
+      docTitle: "حساب μ | آرشیو ابری",
+      docTitleSignup: "ساخت حساب μ | آرشیو ابری",
     },
     en: {
       brand: "Muify",

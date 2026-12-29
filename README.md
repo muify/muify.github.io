@@ -3,7 +3,7 @@
 Source for the Muify website, the browser player and the Cloud Archive account page.
 
 - **English · open source only** → GitHub Pages at <https://muify.github.io/> (`out/pages`)
-- **Persian (فارسی) · میو** → the Muify server at <https://muify.45-135-242-168.nip.io/> (`out/server`)
+- **Persian (فارسی) · μ** → the Muify server at <https://muify.45-135-242-168.nip.io/> (`out/server`)
 - **Account page** → <https://muify.45-135-242-168.nip.io/account/> (sign in / sign up / device link)
 
 The same page is served on the raw server IP (`http://45.135.242.168/`) so no DNS or VPN is needed.
@@ -12,7 +12,7 @@ The same page is served on the raw server IP (`http://45.135.242.168/`) so no DN
 
 | Path | Purpose |
 | --- | --- |
-| `src/content/en.mjs`, `src/content/fa.mjs` | All copy in both languages (EN = open-source apps only; FA = میو + Cloud Archive) |
+| `src/content/en.mjs`, `src/content/fa.mjs` | All copy in both languages (EN = open-source apps only; FA = μ + Cloud Archive) |
 | `src/templates/page.mjs` | Landing page markup: hero, statement, files, organize, web player, Linux, download, cloud (FA), support |
 | `src/styles/` | Hallmark-stamped CSS: brand tokens, base, site, web player, account page |
 | `src/scripts/site.js` | Reveal, menu, copy button and the four-zone web player (only the seven bundled starter tracks) |

@@ -9,8 +9,8 @@ export function renderAccountPage() {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#1ed760">
-  <title>حساب میو | آرشیو ابری</title>
-  <meta name="description" content="ورود و ساخت حساب برای آرشیو ابری میو">
+  <title>حساب μ | آرشیو ابری</title>
+  <meta name="description" content="ورود و ساخت حساب برای آرشیو ابری μ">
   <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brand/muify-icon-192.png">
   <link rel="preload" href="/assets/fonts/vazirmatn-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -20,9 +20,8 @@ export function renderAccountPage() {
   <svg class="visually-hidden" aria-hidden="true"><symbol id="i-mu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${MU_L}"/><path d="${MU_B}"/></g></symbol></svg>
 
   <header class="acc-top">
-    <a class="acc-brand" href="/" aria-label="میو" data-i18n-aria="brand">
+    <a class="acc-brand" href="/" aria-label="μ" data-i18n-aria="brand">
       <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mu"></use></svg>
-      <span data-i18n="brand">میو</span>
     </a>
     <div class="acc-top__tools">
       <button type="button" class="acc-link-pill" id="lang-toggle">English</button>
@@ -35,8 +34,8 @@ export function renderAccountPage() {
       <div class="acc-card__head">
         <img class="acc-card__icon" src="/assets/brand/muify-icon.svg" width="52" height="52" alt="">
         <div>
-          <h1 data-i18n="title">حساب میو</h1>
-          <p data-i18n="subtitle">ورود به آرشیو ابری میو</p>
+          <h1 data-i18n="title">حساب μ</h1>
+          <p data-i18n="subtitle">ورود به آرشیو ابری μ</p>
         </div>
       </div>
 
@@ -115,7 +114,7 @@ export function renderAccountPage() {
   </main>
 
   <footer class="acc-footer">
-    <a href="/" data-i18n="brand">میو</a> · <a href="https://t.me/muifysupport" target="_blank" rel="noopener">@muifysupport</a>
+    <a href="/" data-i18n="brand">μ</a> · <a href="https://t.me/muifysupport" target="_blank" rel="noopener">@muifysupport</a>
   </footer>
   <script src="/scripts/account.js" defer></script>
 </body>

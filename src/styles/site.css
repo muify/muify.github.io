@@ -301,6 +301,18 @@ html[dir="rtl"] .code { direction: ltr; }
 .cloud-plan__list { display: grid; gap: var(--space-xs); }
 .cloud-plan__list li { position: relative; padding-inline-start: var(--space-lg); line-height: 1.7; }
 .cloud-plan__list li::before { content: ""; position: absolute; inset-inline-start: 0; inset-block-start: 0.65em; width: 8px; height: 8px; border-radius: 50%; background: var(--color-accent); }
+.cloud-pricing { margin-block-start: var(--space-xl); padding: var(--space-xl); border-radius: var(--radius-card); border: 1px solid var(--color-rule-2); background: var(--color-paper-2); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) auto; align-items: center; gap: var(--space-xl); }
+.cloud-pricing__title { font-size: var(--text-xl); font-weight: var(--weight-medium); letter-spacing: var(--tracking-display); line-height: 1.35; }
+.cloud-pricing__note { margin-block-start: var(--space-2xs); font-size: 14px; line-height: 1.8; color: var(--color-muted); max-width: 34ch; }
+.cloud-pricing__options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
+.cloud-pricing__opt { padding: var(--space-md) var(--space-lg); border-radius: var(--radius-card-s); background: var(--color-paper); border: 1px solid var(--color-rule); }
+.cloud-pricing__opt:last-child { border-color: var(--color-accent); }
+.cloud-pricing__name { font-size: 14px; color: var(--color-ink-2); }
+.cloud-pricing__price { margin-block-start: var(--space-2xs); display: flex; align-items: baseline; gap: var(--space-2xs); }
+.cloud-pricing__price strong { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: var(--weight-display); letter-spacing: var(--tracking-display); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.cloud-pricing__price span { font-size: 14px; color: var(--color-ink-2); }
+.cloud-pricing__hint { margin-block-start: var(--space-2xs); font-size: 12px; color: var(--color-muted); }
+.cloud-pricing__cta { white-space: nowrap; }
 
 /* ---------- support (faq rows) ---------- */
 .support__grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: var(--space-2xl); align-items: start; }
@@ -357,6 +369,7 @@ html[dir="rtl"] .code { direction: ltr; }
   .hero__desktop { display: none; }
   .hero__phone { inset-inline: 0; margin-inline: auto; width: min(64vw, 260px); }
   .why__grid, .files__grid, .dl, .support__grid, .cloud__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+  .cloud-pricing { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); padding: var(--space-lg); }
   .why__glyph { display: none; }
   .section-head--split { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); align-items: start; }
   .sleeve { width: min(100%, 320px); }
@@ -371,6 +384,7 @@ html[dir="rtl"] .code { direction: ltr; }
 
 @media (max-width: 40rem) {
   .hero__actions .btn { flex: 1 1 auto; }
+  .cloud-pricing__options { grid-template-columns: minmax(0, 1fr); }
   .files .sleeve { width: min(100%, 300px); margin-inline: auto; }
   .facts__row { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
   .lfacts__item { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }

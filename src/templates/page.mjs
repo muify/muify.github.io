@@ -75,7 +75,7 @@ function renderHeader(c, alt) {
   <div class="container site-header__inner">
     <a class="brand" href="#top" aria-label="${c.nav.home}">
       <svg class="brand__mark" width="28" height="28" aria-hidden="true"><use href="#i-mu"></use></svg>
-      <span class="brand__word">${c.brand}</span>
+      ${c.wordmark === false ? "" : `<span class="brand__word">${c.brand}</span>`}
     </a>
     <nav class="nav" aria-label="${c.nav.ariaLabel}">
       <ul class="nav__list">${links}</ul>
@@ -258,7 +258,7 @@ function renderWebPlayer(c) {
         <aside class="wp__side" aria-label="${u.viewsLabel}">
           <a class="wp__brand" href="#top" aria-label="${c.brand}">
             <img src="/assets/brand/muify-icon.svg" width="28" height="28" alt="">
-            <span>${c.brand}</span>
+            ${c.wordmark === false ? "" : `<span>${c.brand}</span>`}
           </a>
           <nav class="wp__nav" aria-label="${u.viewsLabel}">
             <button class="wp__navbtn is-active" type="button" data-view="home" aria-current="page">${icon("home", "icon icon--20")}<span>${u.home}</span></button>
@@ -474,6 +474,26 @@ function renderCloud(c) {
       </div>`
     )
     .join("\n      ");
+  const pricing = cl.pricing
+    ? `<div class="cloud-pricing reveal" aria-labelledby="cloud-pricing-title">
+    <div class="cloud-pricing__head">
+      <h3 id="cloud-pricing-title" class="cloud-pricing__title">${cl.pricing.title}</h3>
+      <p class="cloud-pricing__note">${cl.pricing.note}</p>
+    </div>
+    <div class="cloud-pricing__options">
+      ${cl.pricing.options
+        .map(
+          (o) => `<div class="cloud-pricing__opt">
+        <p class="cloud-pricing__name">${o.name}</p>
+        <p class="cloud-pricing__price"><strong>${o.price}</strong> <span>${o.unit}</span></p>
+        ${o.hint ? `<p class="cloud-pricing__hint">${o.hint}</p>` : ""}
+      </div>`
+        )
+        .join("\n      ")}
+    </div>
+    <a class="btn btn--primary cloud-pricing__cta" href="${LINKS.telegram}">${cl.pricing.cta}</a>
+  </div>`
+    : "";
   return `
 <section id="cloud" class="section cloud" aria-labelledby="cloud-title">
   <div class="container cloud__grid">
@@ -488,6 +508,9 @@ function renderCloud(c) {
     <div class="cloud__plans reveal" style="--i:2">
       ${plans}
     </div>
+  </div>
+  <div class="container">
+    ${pricing}
   </div>
 </section>`;
 }
@@ -535,7 +558,7 @@ function renderFooter(c, alt) {
 <footer class="site-footer">
   <div class="container">
     <div class="site-footer__top">
-      <p class="site-footer__mark" aria-hidden="true"><svg class="site-footer__mu"><use href="#i-mu"></use></svg><span>${c.brand}</span></p>
+      <p class="site-footer__mark" aria-hidden="true"><svg class="site-footer__mu"><use href="#i-mu"></use></svg>${c.wordmark === false ? "" : `<span>${c.brand}</span>`}</p>
       <div class="site-footer__nav">
         <ul class="site-footer__links">${links}</ul>
         <div class="site-footer__meta">

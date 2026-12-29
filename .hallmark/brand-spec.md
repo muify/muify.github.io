@@ -1,4 +1,4 @@
-# Brand spec · Muify (میو) · from local brand assets 2026-12-29
+# Brand spec · Muify (μ) · from local brand assets 2026-12-29
 source: /data/my/muify-repos/branding/muify-icon.svg, app/src/main/res/values/colors.xml, app/src/main/res/font (local files; no public site existed)
 primary: #1ED760 (muify_green / muify_icon_background; icon gradient #31E273 → #1ED760 → #10AD4E)
 surface: #121212 (muify_base), #050505 (note black in the icon)
