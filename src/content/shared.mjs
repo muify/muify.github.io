@@ -32,10 +32,11 @@ export const LINKS = {
 };
 
 export const RELEASE = {
-  version: "1.3.5",
+  version: "1.3.6",
+  androidVersion: "1.3.5",
   androidApkGithub:
     "https://github.com/muify/android/releases/download/v1.3.5/muify-universal-v1.3.5.apk",
-  linuxAppImage: "https://github.com/muify/linux/releases/download/v1.3.5/muify-linux-v1.3.5.AppImage",
-  linuxDeb: "https://github.com/muify/linux/releases/download/v1.3.5/muify-linux-v1.3.5.deb",
+  linuxAppImage: "https://github.com/muify/linux/releases/download/v1.3.6/muify-linux-v1.3.6.AppImage",
+  linuxDeb: "https://github.com/muify/linux/releases/download/v1.3.6/muify-linux-v1.3.6.deb",
   linuxInstallGithub: "curl -fsSL https://raw.githubusercontent.com/muify/linux/main/install.sh | bash",
 };

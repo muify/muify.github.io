@@ -94,7 +94,7 @@ export default {
   },
   download: {
     title: "Download Muify",
-    lead: `Android and Linux builds, version ${RELEASE.version}. Install the APK directly, no store account.`,
+    lead: "Android and Linux builds. Install the APK directly, no store account.",
     android: {
       title: "Android",
       desc: "Android 8.0 or newer. Universal APK, 90&nbsp;MB.",
@@ -105,7 +105,7 @@ export default {
     },
     linux: {
       title: "Linux",
-      desc: "AppImage or .deb for x86_64, version 1.3.5.",
+      desc: "AppImage or .deb for x86_64, version 1.3.6.",
       directLabel: "Direct downloads:",
       files: [
         { label: "AppImage", href: RELEASE.linuxAppImage },
