@@ -10,7 +10,7 @@ The other two pieces of the web presence live in their own repositories:
   live at <https://muify.github.io/webplayer/>. The "Try the player" button and Player nav link
   here point to `/webplayer/`.
 - **Persian site + account page** (private) → `muify/webpage`, deployed on the Muify server at
-  <https://muify.45-135-242-168.nip.io/>.
+  <https://muify.ir/>.
 
 ## What is in here
 
