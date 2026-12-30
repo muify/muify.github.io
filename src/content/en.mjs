@@ -105,7 +105,7 @@ export default {
     },
     linux: {
       title: "Linux",
-      desc: "AppImage or .deb for x86_64, version 1.3.6.",
+      desc: "AppImage or .deb for x86_64, version 1.3.7.",
       directLabel: "Direct downloads:",
       files: [
         { label: "AppImage", href: RELEASE.linuxAppImage },
