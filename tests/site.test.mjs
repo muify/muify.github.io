@@ -32,9 +32,10 @@ test("english build is open-source only (no Cloud Archive, no account page, no e
   build();
   const en = read("pages/index.html");
   assert.match(en, /<html lang="en" dir="ltr">/);
-  assert.match(en, /<title>Muify: open-source music player for Android and Linux<\/title>/);
+  assert.match(en, /<title>Muify — Feel every note\. Own every track\.<\/title>/);
   assert.match(en, /rel="canonical" href="https:\/\/muify\.github\.io\/"/);
-  assert.match(en, /Your music, yours\./);
+  assert.match(en, /Feel every note\./);
+  assert.match(en, /Own every track\./);
   assert.match(en, /@muifysupport/);
   assert.match(en, /t\.me\/muifysupport/);
   assert.match(en, /github\.com\/muify\/android\/releases/);

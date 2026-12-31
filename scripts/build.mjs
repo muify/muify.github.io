@@ -45,16 +45,17 @@ const notFound = `<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Not found: Muify</title>
+  <title>Not found — Muify</title>
   <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="stylesheet" href="/styles/site.css">
 </head>
 <body>
-  <main class="section theme-light">
-    <div class="container">
-      <h1 class="section-title">This page is not here.</h1>
-      <p class="lead">Muify lives on the home page: an open-source player for Android and Linux.</p>
-      <p><a class="btn btn--primary" href="/">Go to the home page</a></p>
+  <main class="section" style="min-height:100dvh;display:grid;place-items:center;text-align:center;">
+    <div class="container" style="display:flex;flex-direction:column;align-items:center;gap:20px;">
+      <p class="hero__badge">404</p>
+      <h1 class="section-title">This track isn&rsquo;t in the queue.</h1>
+      <p class="lead">Head back home to explore Muify for Android and Linux.</p>
+      <p><a class="btn btn--primary btn--lg btn--shine" href="/">Back to home</a></p>
     </div>
   </main>
 </body>
