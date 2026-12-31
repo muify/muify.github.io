@@ -7,17 +7,19 @@
 
   /* ---------- 1. scroll reveal & count-up ---------- */
   var reveals = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+  var revealEl = function (el) {
+    el.classList.add("is-in");
+    if (io) io.unobserve(el);
+  };
+  var io = null;
   if ("IntersectionObserver" in window && reveals.length && !reduced) {
-    var io = new IntersectionObserver(
+    io = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-in");
-            io.unobserve(entry.target);
-          }
+          if (entry.isIntersecting) revealEl(entry.target);
         });
       },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.06 }
+      { rootMargin: "0px 0px -2% 0px", threshold: 0.01 }
     );
     reveals.forEach(function (el) { io.observe(el); });
   } else {
@@ -129,9 +131,7 @@
   var scrollBar = document.getElementById("scroll-bar");
   var heroPhone = document.querySelector(".hero__phone");
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav__link[href^="#"]'));
-  var sections = navLinks
-    .map(function (a) { return document.querySelector(a.getAttribute("href")); })
-    .filter(Boolean);
+  var sections = Array.prototype.slice.call(document.querySelectorAll("main section[id]"));
   var scrollTick = false;
 
   var updateScroll = function () {
@@ -145,6 +145,14 @@
     if (heroPhone && !reduced && window.innerWidth > 864) {
       var shift = Math.min(44, y * 0.08);
       heroPhone.style.setProperty("--hero-parallax", (-shift).toFixed(1) + "px");
+    }
+    if (reveals.length) {
+      var viewBottom = window.innerHeight * 1.06;
+      reveals.forEach(function (el) {
+        if (!el.classList.contains("is-in") && el.getBoundingClientRect().top <= viewBottom) {
+          revealEl(el);
+        }
+      });
     }
     if (sections.length) {
       var activeId = "";
