@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muify — Feel every note. Own every track.</title>
+  <meta name="description" content="A fast, open-source music player for Android and Linux with native 24-bit FLAC, gapless medleys, synced lyrics, and automatic artwork. Zero ads, zero tracking, no account required.">
+  <meta name="theme-color" content="#060907">
+  <link rel="canonical" href="https://muify.github.io/">
+  <link rel="alternate" hreflang="en" href="https://muify.github.io/">
+  <link rel="alternate" hreflang="fa" href="https://muify.ir/">
+  <link rel="alternate" hreflang="x-default" href="https://muify.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Muify">
+  <meta property="og:title" content="Muify — Feel every note. Own every track.">
+  <meta property="og:description" content="A fast, open-source music player for Android and Linux with native 24-bit FLAC, gapless medleys, synced lyrics, and automatic artwork. Zero ads, zero tracking, no account required.">
+  <meta property="og:url" content="https://muify.github.io/">
+  <meta property="og:image" content="https://muify.github.io/assets/brand/og.png">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/assets/brand/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/brand/muify-icon-192.png">
+  <link rel="preload" href="/assets/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/assets/screenshots/linux-home.webp" media="(min-width: 60.01rem)" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/screenshots/android-now-playing.webp" media="(max-width: 60rem)" fetchpriority="high">
+  <link rel="stylesheet" href="/styles/site.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Muify","applicationCategory":"MultimediaApplication","operatingSystem":"Android 8.0+, Linux","url":"https://muify.github.io/","license":"https://opensource.org/license/mit","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://github.com/muify","https://github.com/muify/android","https://github.com/muify/linux"]}</script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  
+<svg class="sprite" aria-hidden="true" hidden>
+  <symbol id="i-mu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.8 7v12.2c0 2.2-1.2 3.4-2.9 3.4-1.2 0-2.1-.6-2.6-1.5"/><path d="M6.8 7v4.2c0 4.4 2.3 6.8 5.2 6.8s5.2-2.4 5.2-6.8V7"/></g></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="7" y2="7"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="17" y2="17"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 5h5v5"/><path d="M19 5 10 14"/><path d="M19 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3.4 9.1-7 10-3.6-.9-7-5-7-10V6l7-3Z"/><path d="m9.2 12.2 1.9 1.9 3.7-4"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 12h2"/><path d="M7 8v8"/><path d="M11 4v16"/><path d="M15 7v10"/><path d="M19 10v4"/><path d="M21 12h0"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 16-4-4 4-4"/><path d="m16 8 4 4-4 4"/><path d="m14 5-4 14"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-lyrics" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h11"/><path d="M4 18h7"/><circle cx="18" cy="16" r="2.5"/><path d="M20.5 16V10"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.9 5.3L19 10l-5.1 1.7L12 17l-1.9-5.3L5 10l5.1-1.7L12 3Z"/><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></symbol>
+  <symbol id="i-disc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3a9 9 0 0 1 9 9"/></symbol>
+  <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4" rx="1"/><path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 17h4"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3"/><path d="M12 15h5"/></symbol>
+</svg>
+  
+<div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar" id="scroll-bar"></span></div>
+<header class="site-header" id="site-header">
+  <div class="nav-shell">
+    <a class="brand" href="#top" aria-label="Muify home">
+      <span class="brand__tile"><svg class="brand__mark" width="22" height="22" aria-hidden="true"><use href="#i-mu"></use></svg></span>
+      <span class="brand__word">Muify</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul class="nav__list"><li><a class="nav__link" href="#experience">Experience</a></li><li><a class="nav__link" href="#features">Features</a></li><li><a class="nav__link" href="#sources">Sources</a></li><li><a class="nav__link" href="/webplayer/">Player</a></li><li><a class="nav__link" href="#support">Support</a></li></ul>
+    </nav>
+    <div class="site-header__end">
+      <a class="lang" href="https://muify.ir/" hreflang="fa" lang="fa">فارسی</a>
+      <a class="btn btn--primary btn--sm header-cta" href="#download">Download</a>
+      <details class="menu">
+        <summary class="menu__toggle" aria-label="Menu"><svg class="icon icon--20" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg></summary>
+        <nav class="menu__panel" aria-label="Main">
+          <ul class="menu__list"><li><a class="nav__link" href="#experience">Experience</a></li><li><a class="nav__link" href="#features">Features</a></li><li><a class="nav__link" href="#sources">Sources</a></li><li><a class="nav__link" href="/webplayer/">Player</a></li><li><a class="nav__link" href="#support">Support</a></li></ul>
+          <a class="btn btn--primary menu__cta" href="#download">Download</a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+  <main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__backdrop" aria-hidden="true">
+    <div class="hero__orb hero__orb--a"></div>
+    <div class="hero__orb hero__orb--b"></div>
+    <div class="hero__grid-lines"></div>
+    <canvas class="hero__wave" id="hero-wave"></canvas>
+  </div>
+  <div class="container hero__content">
+    <div class="hero__copy">
+      <p class="hero__badge reveal"><span class="eq" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>v1.3.11 · Lossless · Free & Open Source</span></p>
+      <h1 id="hero-title" class="hero__title reveal" style="--i:1">
+        <span class="hero__title-line">Feel every note.</span>
+        <span class="hero__title-line text-accent">Own every track.</span>
+      </h1>
+      <p class="hero__lead reveal" style="--i:2">The local-first music player for Android and Linux built for people who care how music sounds — and who controls it. Native FLAC, gapless playback, synced lyrics, and zero noise.</p>
+      <div class="hero__actions reveal" style="--i:3">
+        <a class="btn btn--primary btn--lg btn--shine" href="#download"><svg class="icon icon--18" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg><span>Download Free</span></a>
+        <a class="btn btn--glass btn--lg" href="/webplayer/"><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-play"></use></svg><span>Launch Web Player</span></a>
+      </div>
+      <ul class="hero__trust reveal" style="--i:4"><li class="hero__trust-item"><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-android"></use></svg><span>Android 8+ & Linux</span></li><li class="hero__trust-item"><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-wave"></use></svg><span>24-bit Lossless FLAC</span></li><li class="hero__trust-item"><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg><span>MIT · No Account</span></li></ul>
+    </div>
+    <div class="hero__stage reveal" id="hero-stage" style="--i:3">
+      <div class="stage-glow" aria-hidden="true"></div>
+      <div class="hero__stage-inner" id="hero-tilt">
+        <figure class="device-window hero__desktop">
+          <div class="device-window__bar" aria-hidden="true">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="device-window__label">Muify · Linux</span>
+          </div>
+          <img src="/assets/screenshots/linux-home.webp" width="1440" height="900" alt="Muify for Linux on its Home screen, showing the library sidebar, playlist tiles, and the Now Playing panel" fetchpriority="high" decoding="async">
+        </figure>
+        <figure class="device-phone hero__phone">
+          <div class="device-phone__notch" aria-hidden="true"></div>
+          <img src="/assets/screenshots/android-now-playing.webp" width="720" height="1600" alt="Muify for Android on the Now Playing screen, playing Harbor by Kai Engel" fetchpriority="high" decoding="async">
+        </figure>
+        <div class="hero__chip hero__chip--1" aria-hidden="true"><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-wave"></use></svg><span>FLAC · 24-bit Lossless</span></div><div class="hero__chip hero__chip--2" aria-hidden="true"><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-lyrics"></use></svg><span>Synced Lyrics · Tap to seek</span></div><div class="hero__chip hero__chip--3" aria-hidden="true"><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg><span>0 Ads · 0 Trackers</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-label="Capabilities">
+  <div class="marquee__track">
+    <div class="marquee__group"><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Native-Rate FLAC</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Gapless Medleys</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Synced Lyrics</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Spotify Export Import</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Telegram Bot Inbox</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Auto Artwork & Bios</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Equalizer & Sleep Timer</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Typo-Tolerant Search</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Android & Linux</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Zero Telemetry</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>MIT Open Source</span></div>
+    <div class="marquee__group" aria-hidden="true"><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Native-Rate FLAC</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Gapless Medleys</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Synced Lyrics</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Spotify Export Import</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Telegram Bot Inbox</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Auto Artwork & Bios</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Equalizer & Sleep Timer</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Typo-Tolerant Search</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Android & Linux</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>Zero Telemetry</span><span class="marquee__item"><span class="marquee__dot" aria-hidden="true"></span>MIT Open Source</span></div>
+  </div>
+</div>
+
+<section id="experience" class="section experience" aria-labelledby="experience-title">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <h2 id="experience-title" class="section-title">Built like a flagship. Run on your terms.</h2>
+      <p class="lead">Switch between mobile and desktop without losing the polish, speed, or audio fidelity you expect from a modern player.</p>
+    </div>
+    <div class="exp-tabs reveal" role="tablist" aria-label="Built like a flagship. Run on your terms." style="--i:1"><button type="button" role="tab" class="exp-tab is-active" id="tab-playback" aria-selected="true" aria-controls="panel-playback" data-exp-tab="0"><svg class="icon icon--18" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-wave"></use></svg><span>Lossless Playback</span></button><button type="button" role="tab" class="exp-tab" id="tab-library" aria-selected="false" aria-controls="panel-library" data-exp-tab="1"><svg class="icon icon--18" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg><span>Smart Library</span></button><button type="button" role="tab" class="exp-tab" id="tab-desktop" aria-selected="false" aria-controls="panel-desktop" data-exp-tab="2"><svg class="icon icon--18" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-terminal"></use></svg><span>Linux Desktop</span></button></div>
+    <div class="exp-panels reveal" style="--i:2">
+      <div class="exp-panel is-active" role="tabpanel" id="panel-playback" aria-labelledby="tab-playback" data-exp-panel="0">
+        <div class="exp-panel__copy">
+          <h3 class="exp-panel__title">Hear the master, not the compromise.</h3>
+          <p class="exp-panel__body">Same-format queues decode FLAC and PCM straight at their native sample rate with zero unnecessary resampling. Edge-only silence trimming stitches consecutive tracks sample-continuously so albums and medleys flow without a single pop.</p>
+          <ul class="exp-panel__list"><li><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>24/32-bit float output on Android 10+ and native-rate Web Audio on Linux</span></li><li><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Synced LRC lyrics with tap-to-seek, offline embedded lyrics, and plain fallback</span></li><li><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Playback speed (0.5–2×), equalizer presets, and end-of-track sleep timer</span></li></ul>
+          <div class="lyric-card" aria-hidden="true"><div class="lyric-card__line"><span class="lyric-card__time num">01:12</span><span>Streetlights blur across the quiet bay</span></div><div class="lyric-card__line is-active"><span class="lyric-card__time num">01:18</span><span>Every chord lands clean without a cut</span></div><div class="lyric-card__line"><span class="lyric-card__time num">01:25</span><span>Keep the record spinning past midnight</span></div></div>
+        </div>
+        <div class="exp-panel__visual exp-panel__visual--phone">
+          <figure class="device-phone device-phone--lg">
+            <div class="device-phone__notch" aria-hidden="true"></div>
+            <img src="/assets/screenshots/android-now-playing.webp" width="720" height="1600" alt="Muify for Android Now Playing screen with album artwork, playback controls, and synced lyrics pill" loading="lazy" decoding="async">
+          </figure>
+        </div>
+      </div>
+
+      <div class="exp-panel" role="tabpanel" id="panel-library" aria-labelledby="tab-library" data-exp-panel="1" hidden>
+        <div class="exp-panel__copy">
+          <h3 class="exp-panel__title">Find any song before you finish typing.</h3>
+          <p class="exp-panel__body">Your library stays crisp even with thousands of tracks. Instant typo-tolerant search indexes titles, albums, artists, and playlists locally — while keyless open catalogs quietly fill in missing covers, bios, and complete album tracklists.</p>
+          <ul class="exp-panel__list"><li><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Pinned favourites, Liked Songs, smart mixes, and Recent Plays history</span></li><li><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Diacritic-insensitive, fuzzy matching across your entire collection in milliseconds</span></li><li><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Automatic covers, artist biographies, and discographies without overwriting your tags</span></li></ul>
+        </div>
+        <div class="exp-panel__visual exp-panel__visual--stack">
+          <figure class="stack-shot stack-shot--back">
+            <img src="/assets/screenshots/android-home-crop.webp" width="900" height="533" alt="Muify for Android Home screen showing quick-access playlist tiles" loading="lazy" decoding="async">
+          </figure>
+          <figure class="stack-shot stack-shot--front">
+            <img src="/assets/screenshots/android-library-crop.webp" width="900" height="533" alt="Muify for Android Your Library screen with pinned playlists and category filters" loading="lazy" decoding="async">
+          </figure>
+        </div>
+      </div>
+
+      <div class="exp-panel" role="tabpanel" id="panel-desktop" aria-labelledby="tab-desktop" data-exp-panel="2" hidden>
+        <div class="exp-panel__copy">
+          <h3 class="exp-panel__title">Four zones. Instant boot. Zero bloat.</h3>
+          <p class="exp-panel__body">A true desktop music workstation designed for Linux. Browse your collection from the sidebar, queue from the Now Playing panel, control playback with hardware media keys, and drop entire folders straight into the window.</p>
+          <ul class="exp-panel__list"><li><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Fast AppImage startup with desktop integration and self-replacing in-app updates</span></li><li><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Automatic folder watching plus incremental rescans that never wipe playlists</span></li><li><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>MP3, FLAC, M4A, AAC, OGG, Opus, WAV, and WebM ready out of the box</span></li></ul>
+        </div>
+        <div class="exp-panel__visual exp-panel__visual--desktop">
+          <figure class="device-window">
+            <div class="device-window__bar" aria-hidden="true">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="device-window__label">Muify · Library</span>
+            </div>
+            <img src="/assets/screenshots/linux-library.webp" width="1440" height="900" alt="Muify for Linux Library view showing the four-zone desktop shell, playlists, and active queue" loading="lazy" decoding="async">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="section features" aria-labelledby="features-title">
+  <div class="container">
+    <div class="section-head section-head--split reveal">
+      <h2 id="features-title" class="section-title">Everything that matters. Nothing that interrupts.</h2>
+      <p class="lead">No feeds pushing trends. No popups begging for upgrades. Just a fast, tactile instrument for your music.</p>
+    </div>
+    <div class="bento">
+      <article class="bento-card bento-card--span7 bento-card--engine reveal" data-spotlight>
+        <div class="bento-card__icon"><svg class="icon icon--22" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-wave"></use></svg></div>
+        <h3 class="bento-card__title">Studio-Grade Audio Engine</h3>
+        <p class="bento-card__body">Lossless is on by default. Mixed queues automatically switch to a smooth 48 kHz seamless medley pipeline — and uniform FLAC queues stay bit-clean at their native sample rate.</p>
+        <div class="wave-bars" aria-hidden="true"><span style="--h:28%;--d:0s"></span><span style="--h:44%;--d:0.14s"></span><span style="--h:62%;--d:0.28s"></span><span style="--h:38%;--d:0.42000000000000004s"></span><span style="--h:76%;--d:0.56s"></span><span style="--h:92%;--d:0.7000000000000001s"></span><span style="--h:54%;--d:0.8400000000000001s"></span><span style="--h:84%;--d:0s"></span><span style="--h:48%;--d:0.14s"></span><span style="--h:70%;--d:0.28s"></span><span style="--h:96%;--d:0.42000000000000004s"></span><span style="--h:60%;--d:0.56s"></span><span style="--h:42%;--d:0.7000000000000001s"></span><span style="--h:78%;--d:0.8400000000000001s"></span><span style="--h:88%;--d:0s"></span><span style="--h:52%;--d:0.14s"></span><span style="--h:66%;--d:0.28s"></span><span style="--h:94%;--d:0.42000000000000004s"></span><span style="--h:46%;--d:0.56s"></span><span style="--h:72%;--d:0.7000000000000001s"></span><span style="--h:58%;--d:0.8400000000000001s"></span><span style="--h:40%;--d:0s"></span><span style="--h:64%;--d:0.14s"></span><span style="--h:34%;--d:0.28s"></span></div>
+        <p class="bento-card__tag">MP3 · FLAC · M4A · OGG · Opus · WAV · WebM</p>
+      </article>
+
+      <article class="bento-card bento-card--span5 bento-card--stats reveal" style="--i:1" data-spotlight>
+        <div class="stat-grid"><div class="stat-item"><span class="stat-item__value num" data-count="0" data-suffix="">0</span><span class="stat-item__label">Ads or popups</span></div><div class="stat-item"><span class="stat-item__value num" data-count="0" data-suffix="">0</span><span class="stat-item__label">Trackers & analytics</span></div><div class="stat-item"><span class="stat-item__value num" data-count="100" data-suffix="%">100%</span><span class="stat-item__label">Offline-ready core</span></div></div>
+        <p class="bento-card__body">Your library, playlists, and listening history live in private storage on your own device.</p>
+      </article>
+
+      <article class="bento-card bento-card--span4 reveal" style="--i:1" data-spotlight>
+        <div class="bento-card__icon"><svg class="icon icon--22" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-lyrics"></use></svg></div>
+        <h3 class="bento-card__title">Live Synced Lyrics</h3>
+        <p class="bento-card__body">Read along with timing-matched lyrics from LRCLIB or embedded LRC tags. Tap any line to jump right to the chorus.</p>
+        <div class="mini-lyrics" aria-hidden="true"><p class="mini-lyrics__line">Hold the quiet air between the tracks</p><p class="mini-lyrics__line is-active">Let the vinyl warmth fill up the room</p><p class="mini-lyrics__line">Every word right on the beat</p></div>
+      </article>
+
+      <article class="bento-card bento-card--span4 reveal" style="--i:2" data-spotlight>
+        <div class="bento-card__icon"><svg class="icon icon--22" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg></div>
+        <h3 class="bento-card__title">Auto Covers & Discographies</h3>
+        <p class="bento-card__body">Missing album art or tracklists? Open catalogs fill covers, years, labels, genres, and artist bios while keeping your tags untouched.</p>
+        <div class="cover-fan" aria-hidden="true">
+          <img src="/assets/screenshots/android-home-crop.webp" width="900" height="533" alt="" loading="lazy" decoding="async">
+        </div>
+      </article>
+
+      <article class="bento-card bento-card--span4 bento-card--os reveal" style="--i:3" data-spotlight>
+        <div class="bento-card__icon"><svg class="icon icon--22" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-code"></use></svg></div>
+        <h3 class="bento-card__title">MIT Open Source</h3>
+        <p class="bento-card__body">Every commit is public, releases are signed with SHA-256 checksums, and in-app updaters keep Android and Linux current automatically.</p>
+        <a class="link-arrow" href="https://github.com/muify" rel="noopener"><span>Explore GitHub</span><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="sources" class="section theme-light sources" aria-labelledby="sources-title">
+  <div class="container sources__grid">
+    <div class="sources__copy">
+      <div class="section-head reveal">
+        <h2 id="sources-title" class="section-title">Every way your music arrives.</h2>
+        <p class="lead">Start offline with the bundled starter library, then bring your own collection through private, transparent sources.</p>
+      </div>
+      <div class="source-list reveal" style="--i:1">
+      <button type="button" class="source-item is-active" data-source-idx="0" data-source-status="Folder sync active · Auto-rescan ready" aria-pressed="true">
+        <span class="source-item__icon"><svg class="icon icon--20" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-folder"></use></svg></span>
+        <span class="source-item__text">
+          <span class="source-item__term">Smart Folder Sync</span>
+          <span class="source-item__desc">Point Muify at any folder on your phone or desktop once. New tracks appear automatically on the next scan, with optional SHA-256 deep verification on Android.</span>
+        </span>
+      </button>
+      <button type="button" class="source-item" data-source-idx="1" data-source-status="Bot inbox · Private file sync" aria-pressed="false">
+        <span class="source-item__icon"><svg class="icon icon--20" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-send"></use></svg></span>
+        <span class="source-item__text">
+          <span class="source-item__term">Private Telegram Bot Inbox</span>
+          <span class="source-item__desc">Forward audio files to your own @BotFather bot and Muify pulls them straight into a dedicated Telegram Files playlist — zero third-party cloud required.</span>
+        </span>
+      </button>
+      <button type="button" class="source-item" data-source-idx="2" data-source-status="Local import · Metadata only" aria-pressed="false">
+        <span class="source-item__icon"><svg class="icon icon--20" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-disc"></use></svg></span>
+        <span class="source-item__text">
+          <span class="source-item__term">Spotify Backup Import</span>
+          <span class="source-item__desc">Convert your official Spotify export locally and keep every playlist and liked song — metadata only, zero credentials, zero network requests.</span>
+        </span>
+      </button>
+      <button type="button" class="source-item" data-source-idx="3" data-source-status="Internet Archive · CC licences kept" aria-pressed="false">
+        <span class="source-item__icon"><svg class="icon icon--20" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-archive"></use></svg></span>
+        <span class="source-item__text">
+          <span class="source-item__term">Internet Archive Discovery</span>
+          <span class="source-item__desc">Explore Creative Commons and public-domain releases with licence and attribution preserved on every single track. Optional torrents stay strictly off by default.</span>
+        </span>
+      </button></div>
+    </div>
+    <div class="sources__visual reveal" style="--i:2">
+      <div class="sources__ring" aria-hidden="true"></div>
+      <figure class="device-phone device-phone--sources">
+        <div class="device-phone__notch" aria-hidden="true"></div>
+        <img src="/assets/screenshots/android-sources.webp" width="720" height="1600" alt="Muify Music sources screen on Android showing metadata enrichment, Internet Archive, and opt-in torrent search turned off by default" loading="lazy" decoding="async">
+      </figure>
+      <div class="source-toast" id="source-toast" aria-live="polite">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span id="source-toast-text">Folder sync active · Auto-rescan ready</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="download" class="section theme-signal download" aria-labelledby="download-title">
+  <div class="download__rings" aria-hidden="true"></div>
+  <div class="container download__inner">
+    <div class="section-head section-head--center reveal">
+      <h2 id="download-title" class="section-title">Ready to hit play?</h2>
+      <p class="lead">Direct, signed builds with zero app-store lock-in. Pick your platform and start listening in under a minute.</p>
+    </div>
+
+    <div class="dl-grid">
+      <article class="dl-card reveal" data-spotlight>
+        <div class="dl-card__head">
+          <span class="dl-card__icon"><svg class="icon icon--24" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-android"></use></svg></span>
+          <span class="dl-card__badge num">v1.3.9</span>
+        </div>
+        <h3 class="dl-card__title">Muify for Android</h3>
+        <p class="dl-card__desc">Android 8.0 or newer · Universal APK (90 MB). Install directly with built-in GitHub release updates.</p>
+        <div class="dl-card__actions">
+          <a class="btn btn--primary btn--shine" href="https://github.com/muify/android/releases/download/v1.3.9/muify-universal-v1.3.9.apk"><svg class="icon icon--18" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg><span>Download APK</span></a>
+          <a class="link-arrow link-arrow--light" href="https://github.com/muify/android/releases" rel="noopener"><span>All Android releases</span><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg></a>
+        </div>
+      </article>
+
+      <article class="dl-card reveal" style="--i:1" data-spotlight>
+        <div class="dl-card__head">
+          <span class="dl-card__icon"><svg class="icon icon--24" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-terminal"></use></svg></span>
+          <span class="dl-card__badge num">v1.3.11</span>
+        </div>
+        <h3 class="dl-card__title">Muify for Linux</h3>
+        <p class="dl-card__desc">x86_64 desktop client with icons, launcher entry, and automatic SHA-256 verification.</p>
+        <p class="dl-card__label">One-command install</p>
+        <div class="terminal">
+          <span class="terminal__prompt" aria-hidden="true">$</span>
+          <code class="terminal__cmd" id="install-cmd">curl -fsSL https://raw.githubusercontent.com/muify/linux/main/install.sh | bash</code>
+          <button class="copy" type="button" id="copy-install" data-copy="Copy" data-copied="Copied">
+            <svg class="icon icon--16 copy__copy" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg><svg class="icon icon--16 copy__check" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span class="copy__label">Copy</span>
+          </button>
+        </div>
+        <div class="dl-card__files"><a class="btn btn--outline-light btn--sm" href="https://github.com/muify/linux/releases/download/v1.3.11/muify-linux-v1.3.11.AppImage"><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg><span>Download AppImage</span></a><a class="btn btn--outline-light btn--sm" href="https://github.com/muify/linux/releases/download/v1.3.11/muify-linux-v1.3.11.deb"><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg><span>Download .deb</span></a>
+          <a class="link-arrow link-arrow--light" href="https://github.com/muify/linux/releases" rel="noopener"><span>All Linux releases</span><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="wp-banner reveal" style="--i:2">
+      <div class="wp-banner__copy">
+        <span class="wp-banner__badge"><span class="eq eq--sm" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>Instant preview</span></span>
+        <h3 class="wp-banner__title">Try Muify right in your browser.</h3>
+        <p class="wp-banner__desc">Test the four-zone player interface instantly with our bundled Creative Commons starter library — no install, no signup.</p>
+      </div>
+      <a class="btn btn--primary btn--lg btn--shine" href="/webplayer/"><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-play"></use></svg><span>Open Web Player</span></a>
+    </div>
+
+    <p class="dl-source reveal">
+      <span>MIT-licensed source code:</span>
+      <a href="https://github.com/muify/android" rel="noopener">muify/android</a>
+      <a href="https://github.com/muify/linux" rel="noopener">muify/linux</a>
+    </p>
+  </div>
+</section>
+
+<section id="support" class="section support" aria-labelledby="support-title">
+  <div class="container support__grid">
+    <div class="support__aside">
+      <h2 id="support-title" class="section-title reveal">Straight answers.</h2>
+      <p class="lead reveal" style="--i:1">Everything you need to know before installing.</p>
+      <div class="contact reveal" style="--i:2" data-spotlight>
+        <p class="contact__status"><span class="pulse-dot" aria-hidden="true"></span><span>Human support</span></p>
+        <p class="contact__label">Telegram</p>
+        <a class="contact__handle" href="https://t.me/muifysupport" rel="noopener">@muifysupport</a>
+        <p class="contact__note">Fast, direct replies from the maintainer.</p>
+        <a class="link-arrow" href="https://github.com/muify/android/issues" rel="noopener"><span>GitHub Issues</span><svg class="icon icon--16" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a>
+      </div>
+    </div>
+    <div class="faq reveal" style="--i:1">
+      <details class="faq__item" data-faq-first><summary class="faq__q"><span>Is Muify completely free?</span><span class="faq__plus" aria-hidden="true"></span></summary><div class="faq__body"><p class="faq__a" data-faq="0"></p></div></details><details class="faq__item"><summary class="faq__q"><span>Do I need a VPN or a streaming account?</span><span class="faq__plus" aria-hidden="true"></span></summary><div class="faq__body"><p class="faq__a" data-faq="1"></p></div></details><details class="faq__item"><summary class="faq__q"><span>Can I bring my Spotify playlists over?</span><span class="faq__plus" aria-hidden="true"></span></summary><div class="faq__body"><p class="faq__a" data-faq="2"></p></div></details><details class="faq__item"><summary class="faq__q"><span>Does Muify support lossless FLAC and synced lyrics?</span><span class="faq__plus" aria-hidden="true"></span></summary><div class="faq__body"><p class="faq__a" data-faq="3"></p></div></details><details class="faq__item"><summary class="faq__q"><span>Where are my music files and settings stored?</span><span class="faq__plus" aria-hidden="true"></span></summary><div class="faq__body"><p class="faq__a" data-faq="4"></p></div></details><details class="faq__item"><summary class="faq__q"><span>How do I report a bug or get help?</span><span class="faq__plus" aria-hidden="true"></span></summary><div class="faq__body"><p class="faq__a" data-faq="5"></p></div></details>
+      <script type="application/json" id="faq-data">["Yes. Muify is free, open source, and MIT licensed — with no ads, no paywalls, and no account required.","No. Download the APK or Linux package directly and play your local files completely offline. Zero logins, zero VPN.","Yes. Export your data from Spotify and import the JSON or zip archive locally. Muify brings over playlists, liked songs, and history metadata without asking for Spotify credentials.","Yes. Native-rate FLAC/PCM playback and gapless medley transitions are enabled by default. Lyrics load from embedded LRC tags offline or from LRCLIB online.","Everything lives locally on your device in app-private storage (excluded from Android cloud backup) or your Linux config folder. We operate zero telemetry or tracking servers.","Reach a real person on Telegram at \u003ca href=\"https://t.me/muifysupport\">@muifysupport\u003c/a>, or open an issue directly in our GitHub repositories."]</script>
+    </div>
+  </div>
+  <noscript>
+    <div class="container">
+      <div class="faq faq--static"><div class="faq__staticitem"><p class="faq__staticq">Is Muify completely free?</p><p class="faq__a">Yes. Muify is free, open source, and MIT licensed — with no ads, no paywalls, and no account required.</p></div><div class="faq__staticitem"><p class="faq__staticq">Do I need a VPN or a streaming account?</p><p class="faq__a">No. Download the APK or Linux package directly and play your local files completely offline. Zero logins, zero VPN.</p></div><div class="faq__staticitem"><p class="faq__staticq">Can I bring my Spotify playlists over?</p><p class="faq__a">Yes. Export your data from Spotify and import the JSON or zip archive locally. Muify brings over playlists, liked songs, and history metadata without asking for Spotify credentials.</p></div><div class="faq__staticitem"><p class="faq__staticq">Does Muify support lossless FLAC and synced lyrics?</p><p class="faq__a">Yes. Native-rate FLAC/PCM playback and gapless medley transitions are enabled by default. Lyrics load from embedded LRC tags offline or from LRCLIB online.</p></div><div class="faq__staticitem"><p class="faq__staticq">Where are my music files and settings stored?</p><p class="faq__a">Everything lives locally on your device in app-private storage (excluded from Android cloud backup) or your Linux config folder. We operate zero telemetry or tracking servers.</p></div><div class="faq__staticitem"><p class="faq__staticq">How do I report a bug or get help?</p><p class="faq__a">Reach a real person on Telegram at <a href="https://t.me/muifysupport">@muifysupport</a>, or open an issue directly in our GitHub repositories.</p></div></div>
+    </div>
+  </noscript>
+</section>
+  </main>
+  
+<footer class="site-footer">
+  <div class="site-footer__rule" aria-hidden="true"></div>
+  <div class="container">
+    <div class="site-footer__top">
+      <p class="site-footer__mark" aria-hidden="true">
+        <span class="site-footer__tile"><svg class="site-footer__mu"><use href="#i-mu"></use></svg></span>
+        <span>Muify</span>
+      </p>
+      <div class="site-footer__nav">
+        <ul class="site-footer__links"><li><a class="site-footer__link" href="https://github.com/muify" rel="noopener">GitHub</a></li><li><a class="site-footer__link" href="https://github.com/muify/android" rel="noopener">Android</a></li><li><a class="site-footer__link" href="https://github.com/muify/linux" rel="noopener">Linux</a></li><li><a class="site-footer__link" href="https://t.me/muifysupport" rel="noopener">Telegram</a></li><li><a class="site-footer__link" href="https://github.com/muify/android/blob/main/docs/PRIVACY.md" rel="noopener">Privacy</a></li></ul>
+        <div class="site-footer__meta">
+          <a class="site-footer__link" href="https://github.com/muify/android/blob/main/LICENSE" rel="noopener">MIT License</a>
+          <a class="lang lang--footer" href="https://muify.ir/" hreflang="fa" lang="fa">فارسی</a>
+        </div>
+      </div>
+    </div>
+    <p class="site-footer__tagline">Made for listeners who want to own the room, not rent it.</p>
+    <p class="site-footer__credits" data-credits>Demo tracks: <a href="https://archive.org/details/KaiEngelTheRun">Kai Engel — The Run</a> (CC BY 3.0) &amp; <a href="https://archive.org/details/Audionautix_Acoustic-9870">Jason Shaw — Audionautix: Acoustic</a> (CC BY 3.0 US). Typeface: <a href="https://github.com/muify/webplayer/blob/main/src/assets/fonts/OFL-Figtree.txt">Figtree</a> (SIL OFL).</p>
+  </div>
+</footer>
+  <script src="/scripts/site.js" defer></script>
+</body>
+</html>

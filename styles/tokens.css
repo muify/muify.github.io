@@ -1,0 +1,143 @@
+/* tokens.css — Pure Signal design system for Muify (Figtree only, self-hosted). */
+
+@font-face {
+  font-family: "Figtree";
+  src: url("../assets/fonts/figtree-latin-wght-normal.woff2") format("woff2-variations");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("../assets/fonts/figtree-latin-ext-wght-normal.woff2") format("woff2-variations");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  /* spacing */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 128px;
+
+  /* layout */
+  --container: 1280px;
+  --gutter: clamp(18px, 4vw, 48px);
+  --section-gap: clamp(76px, 9vw, 132px);
+
+  /* type */
+  --font-display: "Figtree", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-body: "Figtree", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-xs: 0.78rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-display: clamp(2.85rem, 6.2vw, 5.5rem);
+  --text-section: clamp(2.1rem, 4vw, 3.5rem);
+  --text-lead: clamp(1.06rem, 1.3vw, 1.28rem);
+
+  --weight-body: 400;
+  --weight-medium: 600;
+  --weight-display: 800;
+  --tracking-display: -0.04em;
+  --head-height: 1.02;
+  --lead-height: 1.6;
+
+  /* motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-micro: 160ms;
+  --dur-short: 280ms;
+  --dur-long: 640ms;
+
+  /* radii */
+  --radius-xs: 6px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+
+  /* z-layers */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-header: 300;
+  --z-progress: 400;
+  --z-tooltip: 600;
+
+  /* Obsidian Studio & Signal Green palette */
+  --c-green: oklch(77.5% 0.215 149);
+  --c-green-hi: oklch(84% 0.208 150);
+  --c-green-lo: oklch(63% 0.178 149);
+  --c-green-deep: oklch(42% 0.125 149);
+  --c-green-glow: oklch(77.5% 0.215 149 / 0.22);
+
+  --c-obs-0: oklch(9.5% 0.012 152);
+  --c-obs-1: oklch(13% 0.014 152);
+  --c-obs-2: oklch(17% 0.016 152);
+  --c-obs-3: oklch(22% 0.018 152);
+  --c-obs-ink: oklch(96.5% 0.008 148);
+  --c-obs-ink-2: oklch(82% 0.018 150);
+  --c-obs-muted: oklch(66% 0.02 150);
+  --c-obs-line: oklch(100% 0 0 / 0.09);
+  --c-obs-line-2: oklch(100% 0 0 / 0.16);
+
+  --c-light-0: oklch(97.2% 0.008 146);
+  --c-light-1: oklch(93.8% 0.014 146);
+  --c-light-ink: oklch(14% 0.018 152);
+  --c-light-ink-2: oklch(30% 0.022 152);
+  --c-light-muted: oklch(46% 0.024 152);
+  --c-light-line: oklch(14% 0.018 152 / 0.11);
+
+  --c-dark-ink: oklch(11% 0.022 152);
+
+  /* semantic default: Obsidian Studio */
+  --color-paper: var(--c-obs-0);
+  --color-surface: var(--c-obs-1);
+  --color-surface-2: var(--c-obs-2);
+  --color-ink: var(--c-obs-ink);
+  --color-ink-2: var(--c-obs-ink-2);
+  --color-muted: var(--c-obs-muted);
+  --color-line: var(--c-obs-line);
+  --color-line-2: var(--c-obs-line-2);
+  --color-accent: var(--c-green);
+  --color-accent-hi: var(--c-green-hi);
+  --color-accent-ink: var(--c-dark-ink);
+
+  --shadow-device: 0 36px 80px -24px oklch(0% 0 0 / 0.78), 0 0 0 1px oklch(100% 0 0 / 0.1);
+  --shadow-card: 0 24px 60px -24px oklch(0% 0 0 / 0.65);
+}
+
+.theme-light {
+  --color-paper: var(--c-light-0);
+  --color-surface: var(--c-light-1);
+  --color-surface-2: #ffffff;
+  --color-ink: var(--c-light-ink);
+  --color-ink-2: var(--c-light-ink-2);
+  --color-muted: var(--c-light-muted);
+  --color-line: var(--c-light-line);
+  --color-line-2: oklch(14% 0.018 152 / 0.2);
+}
+
+.theme-signal {
+  --color-paper: var(--c-green);
+  --color-ink: var(--c-dark-ink);
+  --color-ink-2: oklch(19% 0.032 152);
+  --color-muted: oklch(26% 0.045 152);
+  --color-line: oklch(14% 0.03 152 / 0.18);
+}
