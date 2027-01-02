@@ -33,9 +33,9 @@ export const LINKS = {
 
 export const RELEASE = {
   version: "1.3.11",
-  androidVersion: "1.3.9",
+  androidVersion: "1.3.10",
   androidApkGithub:
-    "https://github.com/muify/android/releases/download/v1.3.9/muify-universal-v1.3.9.apk",
+    "https://github.com/muify/android/releases/download/v1.3.10/muify-universal-v1.3.10.apk",
   linuxAppImage: "https://github.com/muify/linux/releases/download/v1.3.11/muify-linux-v1.3.11.AppImage",
   linuxDeb: "https://github.com/muify/linux/releases/download/v1.3.11/muify-linux-v1.3.11.deb",
   linuxInstallGithub: "curl -fsSL https://raw.githubusercontent.com/muify/linux/main/install.sh | bash",
